@@ -137,19 +137,7 @@ The `MODELS2` directory contains pre-trained models used in this project:
 
 - **Access Complexity Models**: Best-performing CatBoost models and label encoders.  
 - **Impact Prediction Models**: XGBoost models for predicting confidentiality, integrity, and availability impacts.  
-- **Score Prediction Models**: XGBoost regressors for base scores, exploitability scores, and impact scores.  
-
----
-
-## 🤝 Contributors  
-
-👨‍💻 **Team Members**:  
-- **Pradeep Dubey**  
-- **Aman Kumar**  
-- **Apoorva Kakkar**  
-- **Anshi Gupta**  
-
-👨‍🏫 **Supervision**: *Dr. Gaurav Sir*  
+- **Score Prediction Models**: XGBoost regressors for base scores, exploitability scores, and impact scores.    
 
 ---
 
